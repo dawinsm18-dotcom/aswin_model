@@ -82,7 +82,7 @@ const Contact = () => {
               <span>EPISODE 04 // GET IN TOUCH</span>
             </div>
             <span className="text-xs font-mono text-white/40 tracking-wider hidden md:block">
-              // LET'S BUILD SOMETHING CINEMATIC
+              // CONTACT
             </span>
           </div>
 
